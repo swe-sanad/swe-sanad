@@ -15,6 +15,7 @@ sanad@swe-pioneers:~$ whoami --verbose
              dev tooling (MCP servers for Claude Code)
   languages  python · dart · typescript · rust · shell
   location   Zawia, Libya
+  website    https://sanad.id.ly
   status     ● open to interesting work
 ```
 
@@ -116,7 +117,9 @@ idle-workload suspension that makes a fleet of always-available demos cheap to r
 
 [![Email](https://img.shields.io/badge/sanad.arousi%40outlook.com-0078D4?style=flat-square&logo=microsoftoutlook&logoColor=white)](mailto:sanad.arousi@outlook.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/sanadalarousi)
-[![Personal](https://img.shields.io/badge/personal%20%2F%20OSS-@arousi-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/arousi)
+[![![Website](https://img.shields.io/badge/sanad.id.ly-2196F3?style=flat-square&logo=googlechrome&logoColor=white)](https://sanad.id.ly)
+[![SWE Pioneers](https://img.shields.io/badge/swe.com.ly-181717?style=flat-square&logo=safari&logoColor=white)](https://swe.com.ly)
+[Personal](https://img.shields.io/badge/personal%20%2F%20OSS-@arousi-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/arousi)
 
 ```console
 sanad@swe-pioneers:~$ exit
